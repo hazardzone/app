@@ -1,0 +1,9 @@
+services:
+  vite_react:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: vite_react_app
+    ports:
+      - "80:80"
+    restart: unless-stopped
